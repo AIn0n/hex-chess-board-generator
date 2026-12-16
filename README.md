@@ -1,5 +1,5 @@
-> **Warning**  
-> This repo is work in progress.
+
+![Glinski chess setup](./images/hex-board-img.jpg)
 
 # Hexagon chess board generator
 
@@ -7,7 +7,7 @@ This project aim is to simplify the exeperience of playing various hexagonal che
 can be interconnected in any configuration, allowing to play *classic* hexagonal variants like Glinsky chess or
 even more obscure one like starchess.
 
-# Models
+# Generate the models
 
 The models are generated based on `config.yaml` file. Default one can be found at `src/configs/default.conf.yaml`.
 To fit the model your needs, you have a few options to edit the config and generate the STL models.
